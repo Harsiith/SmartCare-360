@@ -55,7 +55,7 @@ SmartCare-360/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Shree-vathsan/SmartCare-360.git
+git clone https://github.com/Harsiith/SmartCare-360.git
 cd SmartCare-360
 ```
 
@@ -131,6 +131,7 @@ Pull requests are welcome! If you'd like to add new features, fix bugs, or impro
 
 Let me know if you want it customized more for deployment (like with render, vercel, docker, etc.) or if you want me to add badge shields or usage examples!
 ```
+
 
 
 
